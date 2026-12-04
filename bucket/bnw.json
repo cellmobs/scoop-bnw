@@ -1,13 +1,13 @@
 {
-    "version": "0.11.9",
+    "version": "0.11.10",
     "description": "Local-first peer-to-peer network for people, agents, and AI capabilities",
     "homepage": "https://github.com/cellmobs/bnw-releases",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cellmobs/bnw-releases/releases/download/v0.11.9/bnw-0.11.9-x86_64-pc-windows-msvc.zip",
-            "hash": "668a7bdcb79fc8ea62487197f6d9be92e42ca32054f3a0764fe3dd2666caa2e6",
-            "extract_dir": "bnw-0.11.9-x86_64-pc-windows-msvc"
+            "url": "https://github.com/cellmobs/bnw-releases/releases/download/v0.11.10/bnw-0.11.10-x86_64-pc-windows-msvc.zip",
+            "hash": "9ecd629dd6cf850063480927446d5ec466dc9243467e42bd3324c680f5cc682f",
+            "extract_dir": "bnw-0.11.10-x86_64-pc-windows-msvc"
         }
     },
     "bin": "bnw.exe",
